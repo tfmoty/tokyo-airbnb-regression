@@ -1,0 +1,11 @@
+# 원자료: Inside Airbnb의 재게시 자제 요청에 따라 올리지 않는다
+data/*
+!data/README.md
+
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
